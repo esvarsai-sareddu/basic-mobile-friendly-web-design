@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esvar | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar glass">
+        <h1 class="logo">Esvar</h1>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content fade-in">
+            <h2>Hello, I’m <span class="highlight">Esvar</span></h2>
+            <p class="tagline">Engineering tomorrow’s digital destiny with precision and poetry.</p>
+
+            <button class="btn ripple" onclick="showMessage()">Greet Me</button>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section fade-in">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-text">
+            I’m a next-gen engineer blending logic, creativity, and imagination.  
+            My work orchestrates innovation — systems that scale, designs that breathe,  
+            and experiences that resonate.  
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section fade-in">
+        <h2 class="section-title">Technical Skills</h2>
+        <ul class="skills-grid">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>Node.js</li>
+            <li>Arduino / IoT</li>
+            <li>AI Integrations</li>
+            <li>Blockchain Basics</li>
+        </ul>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section fade-in">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="project-container">
+            <div class="project-card hover-up">
+                <h3>AI Resume Builder</h3>
+                <p>Crafting intelligent resumes with precision workflows & modern UI.</p>
+            </div>
+
+            <div class="project-card hover-up">
+                <h3>Smart Inventory Logger</h3>
+                <p>RFID-powered tracking platform engineered for reliability.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer glass">
+        © 2025 Esvar — Designed with purpose, delivered with passion.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
